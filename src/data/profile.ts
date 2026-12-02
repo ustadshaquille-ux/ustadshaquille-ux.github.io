@@ -47,6 +47,7 @@ export const profile: Profile = {
   links: [
     { label: "Download CV", href: "/cv/CV-Shaquille-Muttaqi.pdf", icon: "download", primary: true },
     { label: "GitHub",      href: "https://github.com/ustadshaquille-ux",   icon: "github",   primary: true },
+    { label: "LinkedIn",    href: "https://www.linkedin.com/in/shaquillemuttaqi", icon: "linkedin" },
     { label: "Email",       href: "mailto:m.shaquille.m@gmail.com", icon: "mail" },
   ],
 };
