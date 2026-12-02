@@ -9,6 +9,20 @@ import type { ExperienceItem } from "../types";
 
 export const experience: ExperienceItem[] = [
   {
+    role: "Co-Founder",
+    org: "Baqil — web studio for small businesses",
+    period: "Oct 2026 — Present",
+    location: "Jakarta, Indonesia",
+    kind: "venture",
+    link: "https://webumkm.my.id/",
+    points: [
+      "Co-founded a web studio that builds websites for Indonesian small businesses; 4 client websites are live, for a physiotherapy clinic, a migrant-worker training centre, a custom kitchen maker and a renovation contractor.",
+      "Built the sales engine myself: a pipeline that turns Google Maps listings with no website into ready-made demo sites (1,489 published), followed by WhatsApp outreach that goes out only after review in a Discord approval flow.",
+      "Shipped every client site with its own admin panel (Cloudflare Pages Functions + KV) so owners edit text, photos and prices themselves, and handled pricing, closing and revisions directly with the owners.",
+    ],
+    tags: ["Entrepreneurship", "Sales", "Cloudflare", "Automation", "Web Development"],
+  },
+  {
     role: "IT Support Intern",
     org: "Media Group (METRO TV)",
     period: "Mar 2026 — Aug 2026",

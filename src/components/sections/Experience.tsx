@@ -8,6 +8,7 @@ const KIND_META: Record<
   ExperienceItem["kind"],
   { label: string; accent: "tech" | "market" | "neutral" }
 > = {
+  venture: { label: "Founder", accent: "market" },
   internship: { label: "Internship", accent: "tech" },
   freelance: { label: "Freelance", accent: "market" },
   organization: { label: "Organization", accent: "neutral" },
@@ -58,7 +59,16 @@ export function Experience() {
                 <h3 className="text-balance font-poster text-3xl font-normal uppercase leading-[1.05] tracking-[0.01em] text-ink sm:text-4xl">
                   {item.role}
                 </h3>
-                <p className="mt-1.5 text-base font-medium text-ink-2">{item.org}</p>
+                <p className="mt-1.5 text-base font-medium text-ink-2">
+                  {item.link && !isPlaceholder(item.link) ? (
+                    <a href={item.link} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 underline decoration-line underline-offset-4 hover:text-ink">
+                      {item.org}
+                      <Icon name="external" size={13} />
+                    </a>
+                  ) : (
+                    item.org
+                  )}
+                </p>
 
                 <ul className="mt-4 max-w-3xl space-y-2.5">
                   {item.points.map((point, j) =>
